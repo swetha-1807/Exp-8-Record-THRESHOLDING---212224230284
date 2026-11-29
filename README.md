@@ -104,12 +104,12 @@ plt.show()
 
 ### Original Image
 
-<img width="292" height="310" alt="image" src="https://github.com/user-attachments/assets/7587a9ce-3bee-4dc8-ab80-d6f75978ede1" />
+<img width="807" height="326" alt="image" src="https://github.com/user-attachments/assets/35734cfd-ed27-456e-93a7-96ee228d0d14" />
 
 
 ### Global Thresholding
 
-<img width="807" height="326" alt="image" src="https://github.com/user-attachments/assets/35734cfd-ed27-456e-93a7-96ee228d0d14" />
+<img width="292" height="310" alt="image" src="https://github.com/user-attachments/assets/7587a9ce-3bee-4dc8-ab80-d6f75978ede1" />
 
 
 ### Adaptive Thresholding
